@@ -1,3 +1,4 @@
 1.what is git 
 2. why git is useful 
 3. Difference between git and github 
+Text Three git commands learned 
